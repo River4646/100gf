@@ -1,0 +1,26 @@
+# Godot
+.godot/
+export_templates/
+feature_profiles/
+*.translation
+
+# 本地构建产物 / 大文件
+build/
+*.exe
+*.pck
+*.zip
+*.mp4
+*.pptx
+*.docx
+~$*
+
+# 本地工作目录与导出物
+artifacts/
+课程作业/
+.slidep/
+.workbuddy/
+docs/evidence/
+
+# 系统文件
+.DS_Store
+Thumbs.db
